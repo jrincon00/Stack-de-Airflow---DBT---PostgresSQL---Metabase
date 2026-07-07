@@ -71,7 +71,8 @@ Ciudades monitorizadas: Madrid, Salamanca y Barcelona (configurable en `etl/conf
 
 Ejemplo de visualización construida sobre la capa **Gold (marts)**:
 
-![Dashboard Metabase](./screenshots/dashboard_metabase.png)
+![Uploading dashboard_metabase.png…]()
+
 
 *Evolución de la temperatura media diaria por ciudad — datos agregados desde `marts.weather_daily_avg`.*
 
